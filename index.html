@@ -265,6 +265,41 @@
     .nav span{white-space:nowrap}
     .nav{padding:9px 16px}
   }
+  /* =========================================================
+     LEITURA — tipografia maior e cards sem sobra
+     ========================================================= */
+  body{font-size:15px}
+  .eyebrow{font-size:14px}
+  .per{font-size:14px}
+  .seg button,.dates input{font-size:14px}
+  .lbl{font-size:15px;font-weight:500;color:#6E6E73}
+  .hero .lbl{font-size:15px;color:rgba(255,255,255,.75)}
+  .meta{font-size:13.5px;color:#6E6E73}
+  .hero .meta{font-size:13.5px;color:rgba(255,255,255,.72)}
+  .tag{font-size:12.5px;padding:3px 8px 3px 7px}
+  .hd h3{font-size:18px}
+  .hd small,.legend-inline{font-size:13px}
+  .rows li{font-size:14.5px}
+  .rows small{font-size:13px}
+  .scale{font-size:12px}
+  table{font-size:15px}
+  th{font-size:12.5px}
+  .mlb{font-size:12.5px}
+  .nota{font-size:13px}
+  #chart text{font-size:12px}
+  /* indicador principal mais compacto, sem sobra */
+  .hero{padding:22px 26px 16px;display:flex;flex-direction:column}
+  .hero .val{margin:14px 0 12px}
+  #spark{height:46px;margin-top:auto;padding-top:12px}
+  /* indicadores compactos: conteúdo centralizado na altura */
+  .trio>div{display:flex;flex-direction:column;justify-content:center;gap:0}
+  .trio .val{font-size:42px;margin:12px 0 12px}
+  .trio{grid-template-columns:.85fr 1fr 1.45fr}
+  /* gráfico ocupa a altura toda do card */
+  .c-chart{display:flex;flex-direction:column}
+  #chart{flex:1;height:auto;min-height:270px}
+  @media (min-width:641px){.hero .val{font-size:62px}}
+  @media (max-width:640px){.trio .val{font-size:32px}.trio>div{padding:18px 20px}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -449,7 +484,7 @@ const topRound=(x,y,w,h,r)=>{r=Math.min(r,w/2,h);return `M${x},${y+h}V${y+r}Q${x
 function barras(V,de,dias){
   const porDia=porDiaDe(V,de,dias);
   spark(porDia);
-  const el=$('chart'), W=el.clientWidth||600, H=270, pl=8, pr=56, pb=26, pt=30;
+  const el=$('chart'), W=el.clientWidth||600, H=Math.max(270,el.clientHeight||270), pl=8, pr=56, pb=26, pt=30;
   const maxV=Math.max(...porDia.map(p=>p.v));
   const passoY=[25,50,100,150,200,250,500,1000,2000,5000].find(s=>s*4>=maxV*1.02)||10000, max=passoY*4;
   const cw=W-pl-pr, bw=cw/dias, ch=H-pt-pb;

@@ -1,6 +1,6 @@
 /* Gerado por atualizar.py — não editar à mão */
-const ATUALIZADO = "2026-12-14 06:05";
-const ULTIMO_DIA = "2026-12-14";
+const ATUALIZADO = "2026-12-16 09:34";
+const ULTIMO_DIA = "2026-12-16";
 const VENDAS = [
 {
 "data": "2026-11-03",
@@ -420,7 +420,7 @@ const VENDAS = [
 "frete": 98.75,
 "reembolso": -0.0,
 "liquido": 73.8,
-"status": "A caminho"
+"status": "Entregue"
 },
 {
 "data": "2026-12-02",
@@ -492,7 +492,7 @@ const VENDAS = [
 "frete": 8.65,
 "reembolso": -0.0,
 "liquido": 17.89,
-"status": "Informe a NF-e já emitida"
+"status": "A caminho"
 },
 {
 "data": "2026-12-07",
@@ -516,7 +516,7 @@ const VENDAS = [
 "frete": 19.75,
 "reembolso": -0.0,
 "liquido": 14.76,
-"status": "A caminho"
+"status": "Entregue"
 },
 {
 "data": "2026-12-07",
@@ -624,7 +624,7 @@ const VENDAS = [
 "frete": 16.45,
 "reembolso": -0.0,
 "liquido": 10.09,
-"status": "Informe a NF-e já emitida"
+"status": "A caminho"
 },
 {
 "data": "2026-12-10",
@@ -636,7 +636,7 @@ const VENDAS = [
 "frete": 52.95,
 "reembolso": -0.0,
 "liquido": 48.74,
-"status": "Etiqueta impressa"
+"status": "A caminho"
 },
 {
 "data": "2026-12-11",
@@ -648,7 +648,7 @@ const VENDAS = [
 "frete": 19.75,
 "reembolso": -0.0,
 "liquido": 14.76,
-"status": "Etiqueta impressa"
+"status": "Entregue"
 },
 {
 "data": "2026-12-11",
@@ -660,7 +660,7 @@ const VENDAS = [
 "frete": 9.05,
 "reembolso": -0.0,
 "liquido": 17.49,
-"status": "Informe a NF-e já emitida"
+"status": "Entregue"
 },
 {
 "data": "2026-12-12",
@@ -672,7 +672,7 @@ const VENDAS = [
 "frete": 10.25,
 "reembolso": -0.0,
 "liquido": 26.91,
-"status": "Informe a NF-e já emitida"
+"status": "Entregue"
 },
 {
 "data": "2026-12-13",
@@ -682,9 +682,45 @@ const VENDAS = [
 "bruto": 149.95,
 "tarifa": 17.25,
 "frete": 43.26,
+"reembolso": 89.44,
+"liquido": 0.0,
+"status": "Vamos te devolver um pacote antes do dia 30 de dezembro"
+},
+{
+"data": "2026-12-14",
+"anuncio": "MLB7965412004",
+"titulo": "Pote Sorvete 1 Litro Retangular Transparente Tampa Kit 10un Transparente",
+"qtd": 1,
+"bruto": 38.99,
+"tarifa": 4.48,
+"frete": 19.75,
+"reembolso": 14.76,
+"liquido": 0.0,
+"status": "Vamos te devolver um pacote antes do dia 30 de dezembro"
+},
+{
+"data": "2026-12-15",
+"anuncio": "MLB7965412004",
+"titulo": "Pote Sorvete 1 Litro Retangular Transparente Tampa Kit 10un Transparente",
+"qtd": 1,
+"bruto": 38.99,
+"tarifa": 4.48,
+"frete": 19.75,
 "reembolso": -0.0,
-"liquido": 89.44,
-"status": "Para enviar no dia 16 de dezembro"
+"liquido": 14.76,
+"status": "Etiqueta impressa"
+},
+{
+"data": "2026-12-15",
+"anuncio": "MLB5511694779",
+"titulo": "Pote Redondo 1 Litro Sopa E Caldo Com Tampa Lacre Kit 10un Transparente",
+"qtd": 1,
+"bruto": 31.0,
+"tarifa": 3.56,
+"frete": 8.65,
+"reembolso": -0.0,
+"liquido": 18.79,
+"status": "Para enviar amanhã"
 }
 ];
-const VISITAS = [{"data": "2026-10-31", "anuncio": null, "visitas": 2}, {"data": "2026-11-01", "anuncio": null, "visitas": 1}, {"data": "2026-11-02", "anuncio": null, "visitas": 4}, {"data": "2026-11-03", "anuncio": null, "visitas": 15}, {"data": "2026-11-04", "anuncio": null, "visitas": 25}, {"data": "2026-11-05", "anuncio": null, "visitas": 19}, {"data": "2026-11-06", "anuncio": null, "visitas": 18}, {"data": "2026-11-07", "anuncio": null, "visitas": 32}, {"data": "2026-11-08", "anuncio": null, "visitas": 18}, {"data": "2026-11-09", "anuncio": null, "visitas": 34}, {"data": "2026-11-10", "anuncio": null, "visitas": 36}, {"data": "2026-11-11", "anuncio": null, "visitas": 56}, {"data": "2026-11-12", "anuncio": null, "visitas": 43}, {"data": "2026-11-13", "anuncio": null, "visitas": 53}, {"data": "2026-11-14", "anuncio": null, "visitas": 60}, {"data": "2026-11-15", "anuncio": null, "visitas": 49}, {"data": "2026-11-16", "anuncio": null, "visitas": 57}, {"data": "2026-11-17", "anuncio": null, "visitas": 55}, {"data": "2026-11-18", "anuncio": null, "visitas": 79}, {"data": "2026-11-19", "anuncio": null, "visitas": 63}, {"data": "2026-11-20", "anuncio": null, "visitas": 36}, {"data": "2026-11-21", "anuncio": null, "visitas": 40}, {"data": "2026-11-22", "anuncio": null, "visitas": 29}, {"data": "2026-11-23", "anuncio": null, "visitas": 58}, {"data": "2026-11-24", "anuncio": null, "visitas": 55}, {"data": "2026-11-25", "anuncio": null, "visitas": 112}, {"data": "2026-11-26", "anuncio": null, "visitas": 58}, {"data": "2026-11-27", "anuncio": null, "visitas": 51}, {"data": "2026-11-28", "anuncio": null, "visitas": 60}, {"data": "2026-11-29", "anuncio": null, "visitas": 69}, {"data": "2026-11-30", "anuncio": null, "visitas": 138}, {"data": "2026-12-01", "anuncio": null, "visitas": 106}, {"data": "2026-12-02", "anuncio": null, "visitas": 119}, {"data": "2026-12-03", "anuncio": null, "visitas": 119}, {"data": "2026-12-04", "anuncio": null, "visitas": 94}, {"data": "2026-12-05", "anuncio": null, "visitas": 56}, {"data": "2026-12-06", "anuncio": null, "visitas": 63}, {"data": "2026-12-07", "anuncio": null, "visitas": 96}, {"data": "2026-12-08", "anuncio": null, "visitas": 114}, {"data": "2026-12-09", "anuncio": null, "visitas": 104}, {"data": "2026-12-10", "anuncio": null, "visitas": 121}, {"data": "2026-12-11", "anuncio": null, "visitas": 71}, {"data": "2026-12-12", "anuncio": null, "visitas": 83}, {"data": "2026-12-13", "anuncio": null, "visitas": 63}, {"data": "2026-12-14", "anuncio": null, "visitas": 3}];
+const VISITAS = [{"data": "2026-10-31", "anuncio": null, "visitas": 2}, {"data": "2026-11-01", "anuncio": null, "visitas": 1}, {"data": "2026-11-02", "anuncio": null, "visitas": 4}, {"data": "2026-11-03", "anuncio": null, "visitas": 15}, {"data": "2026-11-04", "anuncio": null, "visitas": 25}, {"data": "2026-11-05", "anuncio": null, "visitas": 19}, {"data": "2026-11-06", "anuncio": null, "visitas": 18}, {"data": "2026-11-07", "anuncio": null, "visitas": 32}, {"data": "2026-11-08", "anuncio": null, "visitas": 18}, {"data": "2026-11-09", "anuncio": null, "visitas": 34}, {"data": "2026-11-10", "anuncio": null, "visitas": 36}, {"data": "2026-11-11", "anuncio": null, "visitas": 56}, {"data": "2026-11-12", "anuncio": null, "visitas": 43}, {"data": "2026-11-13", "anuncio": null, "visitas": 53}, {"data": "2026-11-14", "anuncio": null, "visitas": 60}, {"data": "2026-11-15", "anuncio": null, "visitas": 49}, {"data": "2026-11-16", "anuncio": null, "visitas": 57}, {"data": "2026-11-17", "anuncio": null, "visitas": 55}, {"data": "2026-11-18", "anuncio": null, "visitas": 79}, {"data": "2026-11-19", "anuncio": null, "visitas": 63}, {"data": "2026-11-20", "anuncio": null, "visitas": 36}, {"data": "2026-11-21", "anuncio": null, "visitas": 40}, {"data": "2026-11-22", "anuncio": null, "visitas": 29}, {"data": "2026-11-23", "anuncio": null, "visitas": 58}, {"data": "2026-11-24", "anuncio": null, "visitas": 55}, {"data": "2026-11-25", "anuncio": null, "visitas": 112}, {"data": "2026-11-26", "anuncio": null, "visitas": 58}, {"data": "2026-11-27", "anuncio": null, "visitas": 51}, {"data": "2026-11-28", "anuncio": null, "visitas": 60}, {"data": "2026-11-29", "anuncio": null, "visitas": 69}, {"data": "2026-11-30", "anuncio": null, "visitas": 138}, {"data": "2026-12-01", "anuncio": null, "visitas": 106}, {"data": "2026-12-02", "anuncio": null, "visitas": 119}, {"data": "2026-12-03", "anuncio": null, "visitas": 119}, {"data": "2026-12-04", "anuncio": null, "visitas": 94}, {"data": "2026-12-05", "anuncio": null, "visitas": 56}, {"data": "2026-12-06", "anuncio": null, "visitas": 63}, {"data": "2026-12-07", "anuncio": null, "visitas": 96}, {"data": "2026-12-08", "anuncio": null, "visitas": 114}, {"data": "2026-12-09", "anuncio": null, "visitas": 104}, {"data": "2026-12-10", "anuncio": null, "visitas": 121}, {"data": "2026-12-11", "anuncio": null, "visitas": 71}, {"data": "2026-12-12", "anuncio": null, "visitas": 83}, {"data": "2026-12-13", "anuncio": null, "visitas": 65}, {"data": "2026-12-14", "anuncio": null, "visitas": 109}, {"data": "2026-12-15", "anuncio": null, "visitas": 73}, {"data": "2026-12-16", "anuncio": null, "visitas": 21}];

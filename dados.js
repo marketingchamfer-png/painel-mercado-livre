@@ -1,5 +1,5 @@
 /* Gerado por atualizar.py — não editar à mão */
-const ATUALIZADO = "2026-12-17 07:15";
+const ATUALIZADO = "2026-12-17 14:39";
 const ULTIMO_DIA = "2026-12-17";
 const VENDAS = [
 {
@@ -720,7 +720,7 @@ const VENDAS = [
 "frete": 8.65,
 "reembolso": -0.0,
 "liquido": 18.79,
-"status": "Informe a NF-e já emitida"
+"status": "A caminho"
 },
 {
 "data": "2026-12-16",
@@ -744,7 +744,7 @@ const VENDAS = [
 "frete": 11.65,
 "reembolso": -0.0,
 "liquido": 34.36,
-"status": "Informe a NF-e já emitida"
+"status": "A caminho"
 },
 {
 "data": "2026-12-16",
@@ -756,7 +756,7 @@ const VENDAS = [
 "frete": 11.65,
 "reembolso": -0.0,
 "liquido": 34.36,
-"status": "Informe a NF-e já emitida"
+"status": "A caminho"
 },
 {
 "data": "2026-12-17",
@@ -764,11 +764,35 @@ const VENDAS = [
 "titulo": "Balde Plástico 18 Litros Grande Tampa Lacre Alça Kit 3un Preto",
 "qtd": 1,
 "bruto": 104.0,
-"tarifa": -0.0,
+"tarifa": 13.52,
 "frete": 52.95,
 "reembolso": -0.0,
-"liquido": 51.05,
-"status": "Informe a NF-e já emitida"
+"liquido": 37.53,
+"status": "A caminho"
+},
+{
+"data": "2026-12-17",
+"anuncio": "MLB7818285012",
+"titulo": "Pote Redondo 220ml Bolo No Pote Lacre Doces Açaí Kit 10un Transparente",
+"qtd": 1,
+"bruto": 19.5,
+"tarifa": 2.24,
+"frete": 7.35,
+"reembolso": -0.0,
+"liquido": 9.91,
+"status": "A caminho"
+},
+{
+"data": "2026-12-17",
+"anuncio": "MLB5398648631",
+"titulo": "Pote Quadrado 1 Litro Mantimentos Tampa Lacre Kit 10un Transparente",
+"qtd": 2,
+"bruto": 73.8,
+"tarifa": 8.48,
+"frete": 32.9,
+"reembolso": -0.0,
+"liquido": 32.42,
+"status": "A caminho"
 }
 ];
-const VISITAS = [{"data": "2026-10-31", "anuncio": null, "visitas": 2}, {"data": "2026-11-01", "anuncio": null, "visitas": 1}, {"data": "2026-11-02", "anuncio": null, "visitas": 4}, {"data": "2026-11-03", "anuncio": null, "visitas": 15}, {"data": "2026-11-04", "anuncio": null, "visitas": 25}, {"data": "2026-11-05", "anuncio": null, "visitas": 19}, {"data": "2026-11-06", "anuncio": null, "visitas": 18}, {"data": "2026-11-07", "anuncio": null, "visitas": 32}, {"data": "2026-11-08", "anuncio": null, "visitas": 18}, {"data": "2026-11-09", "anuncio": null, "visitas": 34}, {"data": "2026-11-10", "anuncio": null, "visitas": 36}, {"data": "2026-11-11", "anuncio": null, "visitas": 56}, {"data": "2026-11-12", "anuncio": null, "visitas": 43}, {"data": "2026-11-13", "anuncio": null, "visitas": 53}, {"data": "2026-11-14", "anuncio": null, "visitas": 60}, {"data": "2026-11-15", "anuncio": null, "visitas": 49}, {"data": "2026-11-16", "anuncio": null, "visitas": 57}, {"data": "2026-11-17", "anuncio": null, "visitas": 55}, {"data": "2026-11-18", "anuncio": null, "visitas": 79}, {"data": "2026-11-19", "anuncio": null, "visitas": 63}, {"data": "2026-11-20", "anuncio": null, "visitas": 36}, {"data": "2026-11-21", "anuncio": null, "visitas": 40}, {"data": "2026-11-22", "anuncio": null, "visitas": 29}, {"data": "2026-11-23", "anuncio": null, "visitas": 58}, {"data": "2026-11-24", "anuncio": null, "visitas": 55}, {"data": "2026-11-25", "anuncio": null, "visitas": 112}, {"data": "2026-11-26", "anuncio": null, "visitas": 58}, {"data": "2026-11-27", "anuncio": null, "visitas": 51}, {"data": "2026-11-28", "anuncio": null, "visitas": 60}, {"data": "2026-11-29", "anuncio": null, "visitas": 69}, {"data": "2026-11-30", "anuncio": null, "visitas": 138}, {"data": "2026-12-01", "anuncio": null, "visitas": 106}, {"data": "2026-12-02", "anuncio": null, "visitas": 119}, {"data": "2026-12-03", "anuncio": null, "visitas": 119}, {"data": "2026-12-04", "anuncio": null, "visitas": 94}, {"data": "2026-12-05", "anuncio": null, "visitas": 56}, {"data": "2026-12-06", "anuncio": null, "visitas": 63}, {"data": "2026-12-07", "anuncio": null, "visitas": 96}, {"data": "2026-12-08", "anuncio": null, "visitas": 114}, {"data": "2026-12-09", "anuncio": null, "visitas": 104}, {"data": "2026-12-10", "anuncio": null, "visitas": 121}, {"data": "2026-12-11", "anuncio": null, "visitas": 71}, {"data": "2026-12-12", "anuncio": null, "visitas": 83}, {"data": "2026-12-13", "anuncio": null, "visitas": 65}, {"data": "2026-12-14", "anuncio": null, "visitas": 109}, {"data": "2026-12-15", "anuncio": null, "visitas": 73}, {"data": "2026-12-16", "anuncio": null, "visitas": 97}, {"data": "2026-12-17", "anuncio": null, "visitas": 14}];
+const VISITAS = [{"data": "2026-10-31", "anuncio": null, "visitas": 2}, {"data": "2026-11-01", "anuncio": null, "visitas": 1}, {"data": "2026-11-02", "anuncio": null, "visitas": 4}, {"data": "2026-11-03", "anuncio": null, "visitas": 15}, {"data": "2026-11-04", "anuncio": null, "visitas": 25}, {"data": "2026-11-05", "anuncio": null, "visitas": 19}, {"data": "2026-11-06", "anuncio": null, "visitas": 18}, {"data": "2026-11-07", "anuncio": null, "visitas": 32}, {"data": "2026-11-08", "anuncio": null, "visitas": 18}, {"data": "2026-11-09", "anuncio": null, "visitas": 34}, {"data": "2026-11-10", "anuncio": null, "visitas": 36}, {"data": "2026-11-11", "anuncio": null, "visitas": 56}, {"data": "2026-11-12", "anuncio": null, "visitas": 43}, {"data": "2026-11-13", "anuncio": null, "visitas": 53}, {"data": "2026-11-14", "anuncio": null, "visitas": 60}, {"data": "2026-11-15", "anuncio": null, "visitas": 49}, {"data": "2026-11-16", "anuncio": null, "visitas": 57}, {"data": "2026-11-17", "anuncio": null, "visitas": 55}, {"data": "2026-11-18", "anuncio": null, "visitas": 79}, {"data": "2026-11-19", "anuncio": null, "visitas": 63}, {"data": "2026-11-20", "anuncio": null, "visitas": 36}, {"data": "2026-11-21", "anuncio": null, "visitas": 40}, {"data": "2026-11-22", "anuncio": null, "visitas": 29}, {"data": "2026-11-23", "anuncio": null, "visitas": 58}, {"data": "2026-11-24", "anuncio": null, "visitas": 55}, {"data": "2026-11-25", "anuncio": null, "visitas": 112}, {"data": "2026-11-26", "anuncio": null, "visitas": 58}, {"data": "2026-11-27", "anuncio": null, "visitas": 51}, {"data": "2026-11-28", "anuncio": null, "visitas": 60}, {"data": "2026-11-29", "anuncio": null, "visitas": 69}, {"data": "2026-11-30", "anuncio": null, "visitas": 138}, {"data": "2026-12-01", "anuncio": null, "visitas": 106}, {"data": "2026-12-02", "anuncio": null, "visitas": 119}, {"data": "2026-12-03", "anuncio": null, "visitas": 119}, {"data": "2026-12-04", "anuncio": null, "visitas": 94}, {"data": "2026-12-05", "anuncio": null, "visitas": 56}, {"data": "2026-12-06", "anuncio": null, "visitas": 63}, {"data": "2026-12-07", "anuncio": null, "visitas": 96}, {"data": "2026-12-08", "anuncio": null, "visitas": 114}, {"data": "2026-12-09", "anuncio": null, "visitas": 104}, {"data": "2026-12-10", "anuncio": null, "visitas": 121}, {"data": "2026-12-11", "anuncio": null, "visitas": 71}, {"data": "2026-12-12", "anuncio": null, "visitas": 83}, {"data": "2026-12-13", "anuncio": null, "visitas": 65}, {"data": "2026-12-14", "anuncio": null, "visitas": 109}, {"data": "2026-12-15", "anuncio": null, "visitas": 73}, {"data": "2026-12-16", "anuncio": null, "visitas": 97}, {"data": "2026-12-17", "anuncio": null, "visitas": 70}];
